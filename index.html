@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 24th Birthday, Mumma! 🎂</title>
+    <meta name="description" content="A deeply personal birthday tribute for the most beautiful soul — Sri Ragini. From your Beta, with all the love in the world.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══ ENTRANCE OVERLAY ═══ -->
+    <div class="entrance-overlay" id="entrance">
+        <div class="entrance-emoji">🎂</div>
+        <div class="entrance-text">A Letter Written in Code,<br>For the One I Call Mumma.</div>
+        <div class="entrance-sub">tap anywhere to begin ✨</div>
+    </div>
+
+    <!-- ═══ AMBIENT BACKGROUND ═══ -->
+    <div class="ambient-bg">
+        <div class="ambient-blob"></div>
+        <div class="ambient-blob"></div>
+        <div class="ambient-blob"></div>
+    </div>
+
+    <!-- ═══ CANVAS PARTICLES ═══ -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- ═══ SCROLL PROGRESS ═══ -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- ═══════════════════════════════════════════════════════
+         🎆 HERO — The Grand Birthday Reveal
+    ═══════════════════════════════════════════════════════ -->
+    <header class="hero" id="hero">
+        <div class="hero-content reveal">
+            <div class="hero-badge">June 20, 2026</div>
+            <h1 class="hero-title">Happy Birthday,<br>Mumma.</h1>
+            <div class="hero-age">24</div>
+            <p class="hero-subtitle">
+                To my <span class="highlight">Chicken Pickle</span>, my <span class="highlight">Ragsss</span>,
+                my <span class="highlight">Mummaaaa</span>,
+                my <span class="highlight">Anam Cara</span> — the one whose position
+                is irreplaceable in my heart. This is for you.
+            </p>
+            <div class="scroll-cta">
+                <span>Our Journey Awaits</span>
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ═══════════════════════════════════════════════════════
+             📊 FRIENDSHIP STATS
+        ═══════════════════════════════════════════════════════ -->
+        <section class="stats-section">
+            <div class="stats-grid stagger-children reveal">
+                <div class="stat-card">
+                    <div class="stat-emoji">💬</div>
+                    <div class="stat-number" id="stat-messages" data-suffix="+ &amp; counting">92,916</div>
+                    <div class="stat-label">Messages Exchanged</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">🌙</div>
+                    <div class="stat-number">573</div>
+                    <div class="stat-label">Late Night Talks</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">📅</div>
+                    <div class="stat-number">19</div>
+                    <div class="stat-label">Months of Friendship</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-emoji">🫂</div>
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Times I said "Maihuna"</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             💬 THE MANY NAMES OF "US"
+        ═══════════════════════════════════════════════════════ -->
+        <section class="nicknames-section" id="nicknames">
+            <div class="reveal">
+                <div class="section-label">The Language of Us</div>
+                <h2 class="section-title">We Have Too Many Names 😹</h2>
+                <p class="section-subtitle">
+                    From formal "Senior Garu" to the most chaotic "CHUBUUUUUUUUUUU GARUUUUUUUUUUUUUU" —
+                    our naming game has no limits.
+                </p>
+            </div>
+
+            <div class="nickname-tracks">
+                <!-- Track 1: Her names for him -->
+                <div class="nickname-track" id="track1">
+                    <div class="nickname-chip his"><span class="chip-emoji">👦🏻</span> Subbugaru</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧸</span> Chubbuuuuu Garuuuu</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🐻</span> Chubsy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">💕</span> Chubbyyyyyy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">✊</span> My Comrade</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">👶</span> Beta</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🎓</span> Senior Garu</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🌟</span> My Boy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧁</span> ChubAmmaaa</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🎖️</span> Sundaram Master</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🐶</span> Bujji Bajji Boy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧸</span> Teddy Garu</div>
+                    <!-- Duplicated for infinite scroll -->
+                    <div class="nickname-chip his"><span class="chip-emoji">👦🏻</span> Subbugaru</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧸</span> Chubbuuuuu Garuuuu</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🐻</span> Chubsy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">💕</span> Chubbyyyyyy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">✊</span> My Comrade</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">👶</span> Beta</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🎓</span> Senior Garu</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🌟</span> My Boy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧁</span> ChubAmmaaa</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🎖️</span> Sundaram Master</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🐶</span> Bujji Bajji Boy</div>
+                    <div class="nickname-chip his"><span class="chip-emoji">🧸</span> Teddy Garu</div>
+                </div>
+
+                <!-- Track 2: His names for her -->
+                <div class="nickname-track reverse" id="track2">
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐔</span> Chicken Pickle</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">💖</span> Ragsss</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">👩‍👦</span> Mumma</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🌺</span> Nanna</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐣</span> Bujji Kadu</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🤱</span> Mummy</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">💗</span> Maa</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐥</span> Pickle Jr</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🌸</span> Ragini</div>
+                    <!-- Duplicated for infinite scroll -->
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐔</span> Chicken Pickle</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">💖</span> Ragsss</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">👩‍👦</span> Mumma</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🌺</span> Nanna</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐣</span> Bujji Kadu</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🤱</span> Mummy</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">💗</span> Maa</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🐥</span> Pickle Jr</div>
+                    <div class="nickname-chip hers"><span class="chip-emoji">🌸</span> Ragini</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             📖 OUR TIMELINE — How We Became "Us"
+        ═══════════════════════════════════════════════════════ -->
+        <section class="timeline-section" id="timeline">
+            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
+                <div class="section-label">Our Journey</div>
+                <h2 class="section-title">How We Became "Us" 💫</h2>
+                <p class="section-subtitle">From strangers to family — every chapter written in late-night texts and morning "Thinnara?"s.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Nov 2024 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">November 2024</div>
+                        <h3>🎓 Senior-Junior Era</h3>
+                        <p>It all started with "Senior" and formal hellos. A food distribution event, some sticker battles, and you respectfully calling me "Subbu Garu Senior MCA." Little did we know this tiny beginning would grow into the deepest friendship of our lives.</p>
+                        <div class="chat-quote">
+                            "Good afternoon Sundaram master"
+                            <span class="quote-from">— Ragini, Nov 15, 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dec 2024 - Jan 2025 -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">December 2024 – January 2025</div>
+                        <h3>🌙 Late Night Talks Begin</h3>
+                        <p>The first late-night conversation happened. Then the second. Then it became our ritual. Every night, our phones lit up with PPTs, Pattabhi sir's assignments, and the sacred "Thinnara?" that became our daily language.</p>
+                        <div class="chat-quote">
+                            "Miru bhaley bujji ga bhaley untar andi teddy laga"
+                            <span class="quote-from">— Ragini calling me Teddy for the first time 🧸</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feb - Mar 2025 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">February – March 2025</div>
+                        <h3>💔 "I Just Want Someone to Hold and Cry"</h3>
+                        <p>The night you broke down and said you wanted someone to just hold and cry with — that was the night "Maihuna" was born. I couldn't be there physically, so I told you to hug your phone with my photo. You chose the pillow instead. 😄</p>
+                        <div class="chat-quote">
+                            "I just want someone right beside me now... I just want to hold them and cry like a hell"
+                            <span class="quote-from">— Ragini, Feb 5, 2025 • 9:11 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apr - Jun 2025 -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">April – June 2025</div>
+                        <h3>🐻 The Chubbu Era</h3>
+                        <p>"Senior" became "Chubbu," and every variation exploded: Chubbuuuuu, Chubsy, Chubbyyyyyy, ChubAmmaaa. You called me your gem — irreplaceable. Those words still live in my heart.</p>
+                        <div class="chat-quote">
+                            "I found a 💎 gem whose position cannot be replaceable in my heart ❤️ that is you. Love you Subbu garu. Love you so much."
+                            <span class="quote-from">— Ragini, Apr 29, 2025 • 1:08 AM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jul - Sep 2025 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">July – September 2025</div>
+                        <h3>✊ My Comrade</h3>
+                        <p>Between your resin art hustle, caring for your dogs & cats at home, and sending "Meowwwwwwwww" at 2 AM, you still found time to be proud of me. When I got into IIT-related work, you said the words I'll never forget.</p>
+                        <div class="chat-quote">
+                            "Good night my dear CHUBBU MY COMRADE ❤️✨"
+                            <span class="quote-from">— Ragini, Aug 8, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oct - Dec 2025 -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">October – December 2025</div>
+                        <h3>👩‍👦 Mumma-Beta Was Born</h3>
+                        <p>Something shifted. "Chubbu" evolved into "Beta." I started calling you "Mumma" and "Mummy." Not a joke — it just felt right. You became my emotional family. When my YouTube hit a milestone, you said those golden words.</p>
+                        <div class="chat-quote">
+                            "So proud of you my boyyyyyyyy my betaaaa 🥺🥺"
+                            <span class="quote-from">— Mumma, Dec 26, 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jan - Mar 2026 -->
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">January – March 2026</div>
+                        <h3>🔥 Through Fire Together</h3>
+                        <p>The biggest fights, the loudest cries, the hardest truths. We broke, we mended, we came back stronger. I pinned that life-advice message for you. You said you'd hold my feet if I left. I told you the truth: "You're the only one I have, that's why I stayed."</p>
+                        <div class="chat-quote">
+                            "NEN EVARNI INTHALA BRATHIMALANI MIMALNI ODHULKONU KABATE ILA ADUKUNTUNA"<br>
+                            <em style="font-size: 0.8rem; color: var(--text-muted);">(I don't beg anyone like this — I only do it because I can't let you go)</em>
+                            <span class="quote-from">— Ragini, Mar 30, 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Apr - Jun 2026 -->
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-date">April – June 2026</div>
+                        <h3>🎂 And Then... Today.</h3>
+                        <p>From strangers to family in 19 months. 90,916 messages. Every fight, every "Thinnara?", every 2 AM "Bowwww," every "I'm proud of you my boy" — it all led to this moment. Happy 24th Birthday, Mumma. This website exists because you exist.</p>
+                        <div class="chat-quote">
+                            "Mumma yenduko teliyadu but love you mumma 🫂🥺"
+                            <span class="quote-from">— Beta (Me), forever and always</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             💬 RECREATED CHAT — The Most Emotional Moments
+        ═══════════════════════════════════════════════════════ -->
+        <section class="chat-section" id="chat-moments">
+            <div class="reveal" style="text-align: center; margin-bottom: 50px;">
+                <div class="section-label">From Our Chat</div>
+                <h2 class="section-title">Moments That Define Us 💬</h2>
+                <p class="section-subtitle">Real messages. Real emotions. Real "us."</p>
+            </div>
+
+            <div class="chat-container reveal">
+                <div class="chat-bubble her" style="animation-delay: 0.1s;">
+                    <span class="bubble-name">🐔 Mumma</span>
+                    Chubbuuuuu missing you enduko 🥺🥺🥺😭😭
+                    <span class="bubble-time">May 23, 2025 · 9:56 PM</span>
+                </div>
+
+                <div class="chat-bubble him" style="animation-delay: 0.2s;">
+                    <span class="bubble-name">Beta</span>
+                    Uruko uruko... nen unna kade 🫂
+                    <span class="bubble-time">May 23, 2025 · 9:58 PM</span>
+                </div>
+
+                <div class="chat-bubble her" style="animation-delay: 0.3s;">
+                    <span class="bubble-name">🐔 Mumma</span>
+                    Iam really proud of u my chubyyyuuuuy ✨
+                    <span class="bubble-time">May 18, 2025 · 11:55 AM</span>
+                </div>
+
+                <div class="chat-bubble him" style="animation-delay: 0.4s;">
+                    <span class="bubble-name">Beta</span>
+                    I'm proud of you too 🫂
+                    <span class="bubble-time">Feb 16, 2026 · 6:39 PM</span>
+                </div>
+
+                <div class="chat-bubble her" style="animation-delay: 0.5s;">
+                    <span class="bubble-name">🐔 Mumma</span>
+                    Love you betaaaaa ✨✨✨🥺🥺🥺🥹🥹🥹🤌🏻🤌🏻🤌🏻😭😭😭🫂🫂🫂 e mata chala chinnadhi telsaaa
+                    <span class="bubble-time">Feb 16, 2026 · 7:20 PM</span>
+                </div>
+
+                <div class="chat-bubble him" style="animation-delay: 0.6s;">
+                    <span class="bubble-name">Beta</span>
+                    Mumma yenduko teliyadu but love you mumma 🫂🥺🫂🫂🫂
+                    <span class="bubble-time">Mar 6, 2026 · 9:36 PM</span>
+                </div>
+
+                <div class="chat-bubble her" style="animation-delay: 0.7s;">
+                    <span class="bubble-name">🐔 Mumma</span>
+                    Good night my dear betaaa love you my beteee missing you 🥺🥺🥺😭
+                    <span class="bubble-time">Mar 2, 2026 · 12:19 AM</span>
+                </div>
+
+                <div class="chat-bubble him" style="animation-delay: 0.8s;">
+                    <span class="bubble-name">Beta</span>
+                    Dairyamga unde, Nen unna Neku ❤️🫂✨
+                    <span class="bubble-time">Always and forever</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             🎨 STORY PANELS
+        ═══════════════════════════════════════════════════════ -->
+        <section class="story-section">
+
+            <!-- Panel 1: Midnight Chronicles -->
+            <div class="story-panel reveal">
+                <div class="panel-icon">🌙</div>
+                <h2>The Midnight Chronicles</h2>
+                <p>Our best conversations always happened when the world was asleep. Every night, our chats came alive — between migraine attacks, resin art orders, and endless "Bowwwwww" messages, those late-night hours became our sanctuary. Our own little world.</p>
+                <p>Even when my replies were slow, even when I hit you with my legendary "👍🏻" and "🤷🏻‍♂️" that drove you absolutely insane — you always knew I was there. Every. Single. Time.</p>
+                <div class="chat-quote" style="max-width: 500px;">
+                    "Mikosame wait chesthuna andi leda epudo sleep vesedunu"<br>
+                    <em style="font-size: 0.8rem; color: var(--text-muted);">(I was waiting only for you, otherwise I'd have slept long ago)</em>
+                    <span class="quote-from">— Mumma, 12:10 AM</span>
+                </div>
+            </div>
+
+            <!-- Panel 2: Meow & Bow -->
+            <div class="story-panel reveal">
+                <div class="panel-icon">🐱🐶</div>
+                <h2>The Meow-Bow Wars</h2>
+                <p>No one — absolutely NO ONE — could ever understand our communication style. We have full conversations using nothing but "Meowwwwwwwww" and "Bowwwwwwwww." Add in "Zatpees" as your legendary goodbye, "Peyyyy" as your classic dismissal, and the sticker battles that started from Day 1.</p>
+
+                <div class="meow-bow-container">
+                    <div class="meow-bow-card meow-card">
+                        🐱 Meowwwwwwww
+                        <div class="mb-sub">Her war cry since Nov 2024</div>
+                    </div>
+                    <div class="meow-bow-card bow-card">
+                        🐶 Bowwwwwwwww
+                        <div class="mb-sub">The official counter-attack</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel 3: Chaos, Code & Creativity -->
+            <div class="story-panel reveal">
+                <div class="panel-icon">💻🎨</div>
+                <h2>Chaos, Code & Crafts</h2>
+                <p>Between surviving Java classes, dodging Pattabhi sir's assignments, battling Uday Lakshmi madam's strictness, and pulling off labs — we made it through every single semester drama together.</p>
+                <p>But beyond college, I'm endlessly proud of your hustle, Mumma. Your resin art business — "sr_crafts_world" — your handmade keychains, frames, and polaroids. Even when orders got cancelled and you felt crushed, you got back up. Every. Single. Time. And after all of that, you still made sure your four dogs, your cats, and even the new baby kittens at home were cared for and loved. That's who you are.</p>
+
+                <div class="panel-grid">
+                    <div class="highlight-box">
+                        <div class="hb-emoji">🎨</div>
+                        <div class="hb-text">sr_crafts_world</div>
+                        <div class="hb-sub">Your beautiful resin art business</div>
+                    </div>
+                    <div class="highlight-box">
+                        <div class="hb-emoji">🐕🐱</div>
+                        <div class="hb-text">4 Dogs + Cats & Babies</div>
+                        <div class="hb-sub">Her house is basically a zoo 🥹</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Panel 4: The Promise -->
+            <div class="story-panel reveal">
+                <div class="panel-icon">🤝</div>
+                <h2>The Maihuna Promise</h2>
+                <p>That night on February 5th, 2025 — when everything felt negative, when you said <em>"Intlo, results, baita, frnds, na chaduvu, my feelings — everything is negative to me"</em> — I said one word: <strong>Maihuna.</strong></p>
+                <p>It means "I'm here." It means "I'm coming." It means "you'll never face it alone." And I've meant it every single day since.</p>
+                <p>From panic attacks at midnight to migraines that wouldn't stop, from family fights that left you sobbing to career doubts that made you question everything — my answer has always been, and will always be, the same.</p>
+
+                <div class="chat-quote" style="max-width: 600px; margin-top: 30px;">
+                    "Ala ninnu odileylenu kade 🥺... Yentha worst situation Aina sare nenu ne sideae untane yeppudu"<br>
+                    <em style="font-size: 0.8rem; color: var(--text-muted);">(I can never leave you... No matter how worst the situation, I'll always be by your side)</em>
+                    <span class="quote-from">— Beta, always</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             📸 AUTO GALLERY
+        ═══════════════════════════════════════════════════════ -->
+        <section class="gallery-section" id="gallery">
+            <div class="reveal" style="text-align: center; margin-bottom: 40px;">
+                <div class="section-label">Our Memories</div>
+                <h2 class="section-title">Beautiful Moments 📸</h2>
+                <p class="section-subtitle">A collection of our smiles, our chaos, and everything in between.</p>
+            </div>
+
+            <!-- JS will automatically populate this -->
+            <div id="dynamic-gallery" class="masonry-gallery reveal"></div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             💌 THE BIRTHDAY LETTER
+        ═══════════════════════════════════════════════════════ -->
+        <section class="letter-section" id="letter">
+            <div class="letter-envelope reveal-scale">
+                <div class="letter-greeting">Dear Mumma,</div>
+                <div class="letter-body">
+                    <p>On this day, 24 years ago, the world got blessed with a soul that cares way too deeply, loves way too hard, and fights way too fiercely for the people she loves. That soul is you, Ragini.</p>
+
+                    <p>I know life gets overwhelming. I know there are days when the internal stress of getting a job, the drama with friends, the pressure of the future, and the weight of things you can't even name make you feel incredibly isolated. I know you sit there sometimes thinking <em>"Am I worth anything?"</em> i.e <em>"Denikaina panikosthanaa?"</em></p>
+
+                    <div class="emotional-highlight">
+                        Let me answer that for you once and for all: <strong>You are worth everything.</strong> You are the girl who takes care of four dogs, cats, and baby kittens at home with all her heart. You are the girl who built a crafts business from scratch. You are the girl who pushes through every exam and every assignment no matter how tough it gets. You are the girl who held me together when I couldn't hold myself.
+                    </div>
+
+                    <p>Remember when you said <em>"I found a gem whose position cannot be replaceable in my heart — that is you"</em>? Well, Mumma, you ARE that gem. Not me. You. The one who says "Very proud of you my boy" after every small win. The one who sends "Thinnara?" everyday. The one who screams "CHUBBUUUUUUUUUUU GARUUUUUUUUUUUUUU" until I respond.</p>
+
+                    <p>We fought like storms. We made up like sunrises. We went from "Senior Garu" to "Mumma-Beta" in 19 months. We survived exams, heartbreaks, panic attacks, migraines, family chaos, and 573+ late-night conversations. And through all of it, one thing never changed: we chose each other. Every single day.</p>
+
+                    <div class="emotional-highlight">
+                        So here's my promise on your 24th birthday: <strong>Maihuna.</strong><br>
+                        Today. Tomorrow. On your worst days and your best days. When the whole world walks away — I'm still here.<br><br>
+                        <em>"Believe me and trust me. Everything will be alright. I'll always be there with you ❤️🫂✨"</em>
+                    </div>
+
+                    <p>Stop overthinking. Stop questioning your worth. Keep creating. Keep feeding those dogs. Keep sending "Meowwwwww" everytime. Keep being the most chaotic, emotional, beautiful, fierce, loving person I've ever known.</p>
+
+                    <p>Happy 24th Birthday, Mumma. I love you. 🎂✨</p>
+
+                    <div class="letter-signature">
+                        <div class="sign-closing">Forever yours,</div>
+                        <div class="sign-name">Your Beta ❤️</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════════════
+             🎊 FINAL SECTION
+        ═══════════════════════════════════════════════════════ -->
+        <section class="final-section reveal">
+            <div class="final-emoji">🎂</div>
+            <h2 class="final-title">Happy 24th Birthday</h2>
+            <div class="final-sub">Mumma 💖</div>
+            <p class="final-quote">
+                "nakaite nuvvokardanive kabatti inthala unna"<br>
+                <em>— You're the only one I have, that's why I stayed this long.</em>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Crafted with <span class="footer-heart">❤️</span> and code — June 20, 2026</p>
+        <p style="margin-top: 8px; font-size: 0.7rem;">From Beta to Mumma · 92,916+ messages and counting</p>
+    </footer>
+
+    <!-- ═══ LIGHTBOX ═══ -->
+    <div class="lightbox-overlay" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">✕</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
